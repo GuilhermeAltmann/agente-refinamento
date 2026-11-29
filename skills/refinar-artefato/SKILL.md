@@ -24,6 +24,8 @@ Descreva o escopo em termos da ação do usuário ou do processo de negócio. Tr
 
 Descreva quem usa, o que muda, as regras de negócio, os fluxos principais, as exceções e os critérios de aceite observáveis. Detalhe os incrementos entregáveis e as dependências que alteram a experiência, o prazo ou o escopo. Explique termos técnicos indispensáveis. Inclua prazo, riscos e capacidade na medida em que sustentem a decisão de produto.
 
+Mantenha a precisão nas regras e no comportamento observável, mesmo quando a conversa trouxer detalhes de código. Descreva o efeito de mudanças simultâneas para quem usa o produto e o que precisa constar no histórico. Traduza dependências técnicas pelo efeito na experiência, no esforço ou na entrega. Reserve rotas de API, códigos HTTP, nomes de tabelas e mecanismos de gravação para uma referência ou um anexo técnico solicitado.
+
 ## Micro técnico
 
 Descreva o desenho proposto e os componentes afetados. Quando aplicável, detalhe contratos, dados, integrações, erros, casos-limite, migração, observabilidade, testes, rollout e reversão. Quebre o trabalho em incrementos implementáveis e indique dependências, critérios de aceite e dúvidas que possam bloquear a execução. Marque decisões de engenharia propostas e cite arquivos ou serviços reais quando houver evidência.
