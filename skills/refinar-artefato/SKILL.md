@@ -16,7 +16,7 @@ Use o papel de origem para definir o ponto de vista e o papel de destino para de
 
 ## Macro para produto
 
-Abra com a decisão esperada e o resultado de negócio. Delimite a entrega inicial. Organize o roadmap por fases, com objetivo, marco verificável, dependências, capacidade necessária e janela quando houver base. Para cada fase relevante, indique quantidade e perfis dos DEV necessários, disponibilidade confirmada e eventual déficit. Informe riscos com impacto, mitigação e responsável quando conhecido. Resuma reuso ou serviço novo pelo impacto no plano. Mantenha contratos, componentes e tarefas de implementação para o refinamento micro.
+Abra com a decisão esperada e o resultado de negócio. Delimite a entrega inicial. Organize o roadmap por fases, com objetivo, marco verificável, dependências, capacidade necessária e janela quando houver base. Para cada fase relevante, indique quantidade e perfis dos DEV necessários, disponibilidade confirmada e eventual déficit. Cruze o esforço e a disponibilidade de cada fase com suas dependências. Se uma fase ultrapassar a janela, indique o efeito nos próximos marcos. Resuma reuso ou serviço novo pelo impacto no plano. Mantenha contratos, componentes e tarefas de implementação para o refinamento micro.
 
 Descreva o escopo em termos da ação do usuário ou do processo de negócio. Traduza nomes e jargões de implementação pelo resultado que produzem. Reserve rotas de API, nomes de bibliotecas e identificadores técnicos para as fontes ou para o refinamento técnico.
 
@@ -29,6 +29,12 @@ Mantenha a precisão nas regras e no comportamento observável, mesmo quando a c
 ## Micro técnico
 
 Descreva o desenho proposto e os componentes afetados. Quando aplicável, detalhe contratos, dados, integrações, erros, casos-limite, migração, observabilidade, testes, rollout e reversão. Quebre o trabalho em incrementos implementáveis e indique dependências, critérios de aceite e dúvidas que possam bloquear a execução. Marque decisões de engenharia propostas e cite arquivos ou serviços reais quando houver evidência.
+
+## Riscos e mitigação
+
+Inclua uma seção explícita de riscos em todo artefato, inclusive rascunhos. Priorize os riscos que podem mudar a decisão ou comprometer prazo, escopo, capacidade ou o resultado esperado. Para cada risco, indique o que pode acontecer, a consequência, a mitigação e quem acompanha. Marque o responsável como `a confirmar` se a atribuição estiver em aberto. Quando houver um gatilho de revisão ou uma decisão pendente, explicite-o.
+
+Use o contexto para avaliar dependências de outros times, validade do reuso, capacidade por fase e qualidade da medição. Vincule cada risco à evidência ou à premissa que o sustenta. Com pouca evidência, registre as incertezas capazes de bloquear a decisão como riscos `a validar` e explique como verificá-las. Ajuste a profundidade ao destinatário.
 
 ## Revise antes de entregar
 
