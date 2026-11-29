@@ -18,6 +18,8 @@ Use o papel de origem para definir o ponto de vista e o papel de destino para de
 
 Abra com a decisão esperada e o resultado de negócio. Delimite a entrega inicial. Organize o roadmap por fases, com objetivo, marco verificável, dependências, capacidade necessária e janela quando houver base. Para cada fase relevante, indique quantidade e perfis dos DEV necessários, disponibilidade confirmada e eventual déficit. Informe riscos com impacto, mitigação e responsável quando conhecido. Resuma reuso ou serviço novo pelo impacto no plano. Mantenha contratos, componentes e tarefas de implementação para o refinamento micro.
 
+Descreva o escopo em termos da ação do usuário ou do processo de negócio. Traduza nomes e jargões de implementação pelo resultado que produzem. Reserve rotas de API, nomes de bibliotecas e identificadores técnicos para as fontes ou para o refinamento técnico.
+
 ## Micro para produto
 
 Descreva quem usa, o que muda, as regras de negócio, os fluxos principais, as exceções e os critérios de aceite observáveis. Detalhe os incrementos entregáveis e as dependências que alteram a experiência, o prazo ou o escopo. Explique termos técnicos indispensáveis. Inclua prazo, riscos e capacidade na medida em que sustentem a decisão de produto.
