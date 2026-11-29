@@ -11,6 +11,7 @@ Comece após estabelecer o papel e o destinatário. Use o que já estiver no cha
 
 - Identifique quem sente o problema, o impacto atual, o objetivo, o resultado observável que sinaliza sucesso e a decisão esperada do destinatário.
 - Delimite a primeira entrega, o que fica fora, restrições e dependências. Esclareça quando um prazo é uma meta, uma exigência externa ou um compromisso já assumido.
+- Investigue o que pode comprometer a entrega ou invalidar a medição do resultado. Quando a evidência for insuficiente, confirme a premissa mais crítica para a decisão e identifique quem pode verificá-la ou agir se o risco se concretizar.
 - Se a demanda vier como solução pronta, investigue o problema por trás dela. Se a prioridade ou o escopo conflitar com evidências, explicite o conflito e pergunte quem pode resolvê-lo.
 
 ## Consulte o conhecimento da empresa
